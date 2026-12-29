@@ -1,6 +1,6 @@
  <div align="center">
 
-# 👑 CROWNED IN CODE
+![Crowned in Code](banner.png)
 
 ### Dom Barnes-Scott
 **Aspiring Software Engineer | Creative Entrepreneur**
